@@ -1,0 +1,6 @@
+@AIReactPeopleBackend.Web_HostAddress = http://localhost:5233
+
+GET {{AIReactPeopleBackend.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
